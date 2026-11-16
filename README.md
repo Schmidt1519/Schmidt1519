@@ -19,11 +19,9 @@ Knowing the tech field is a vast world that requires endless learning, I look fo
 
 🌱 I’m currently improving **C#** skills and learning **Azure cloud services and CI/CD pipelines**
 
-👨‍💻 My portfolio is [here](https://schmidt1519.github.io/portfolio/)
+👨‍💻 My portfolio is [here](https://www.leightonschmidt.dev/)
 
 📫 Reach me at **schmidt1519@gmail.com**
-
-📄 My resume is [here](https://schmidt1519.github.io/resume/)
 
 :heart: My interests include **Family, Coding, Fitness, Self Hosting, Sports, AI, Hiking, Music**
 
