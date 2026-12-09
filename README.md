@@ -15,7 +15,7 @@ Knowing the tech field is a vast world that requires endless learning, I look fo
 
 ### About me:
 
-🔭 I’m currently working on **Mind and Body Infusions & Wellness website and marketing** (my wife's small business).
+🔭 I’m currently working on [**Mind and Body Wellness website and marketing**](https://www.mindandbody.health/).
 
 🌱 I’m currently improving **C#** skills and learning **Azure cloud services** and constantly trying out new **AI tools** to improve my workflows.
 
