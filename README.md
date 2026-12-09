@@ -17,13 +17,13 @@ Knowing the tech field is a vast world that requires endless learning, I look fo
 
 🔭 I’m currently working on **Mind and Body Infusions & Wellness website and marketing** (my wife's small business).
 
-🌱 I’m currently improving **C#** skills and learning **Azure cloud services** and constantly trying out new AI tools to improve my workflows.
+🌱 I’m currently improving **C#** skills and learning **Azure cloud services** and constantly trying out new **AI tools** to improve my workflows.
 
 👨‍💻 My portfolio is [here](https://www.leightonschmidt.dev/)
 
 📫 Reach me at **schmidt1519@gmail.com**
 
-:heart: My interests include **Family, Coding, Fitness, Self Hosting, Sports, AI, Hiking, Music**
+:heart: My interests include **Family, Coding, AI, Fitness, Self Hosting, Sports, Hiking, Music**
 
 <br/>
 
