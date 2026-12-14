@@ -51,8 +51,9 @@ Knowing the tech field is a vast world that requires endless learning, I look fo
 
 <a href="https://cursor.com" target="_blank" rel="noreferrer"> <img src="https://thesvg.org/icons/cursor/light.svg" alt="cursor" width="40" height="40"/> </a>
 <a href="https://claude.ai" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/claude/default.svg" alt="claude" width="40" height="40"/> </a>
-<a href="https://anthropic.com" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/claude-code/color.svg" alt="claude-code" width="40" height="40"/> </a>
-<a href="https://n8n.io" target="_blank" rel="noreferrer"> <img src="https://guidelines.n8n.design/downloads/logo/symbol/n8n-symbol-white.svg" alt="n8n" width="40" height="40"/> </a>
+<a href="https://claude.com/product/claude-code" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/claude-code/color.svg" alt="claude-code" width="40" height="40"/> </a>
+<a href="https://n8n.io" target="_blank" rel="noreferrer"> <img src="https://guidelines.n8n.design/downloads/logo/symbol/n8n-symbol-black.svg" alt="n8n" width="40" height="40"/> </a>
+
 
 <br/>
 
